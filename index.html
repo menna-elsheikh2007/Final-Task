@@ -1,0 +1,309 @@
+<!-- <DocType html>
+    <html>
+        <head>
+            <title>Form.</title>
+            <style>
+                .form-group label {
+                    display: inline-block;
+                    width : 60px;
+                }
+            </style>
+        </head>
+       <body>
+        <form>
+                       <div class ="form-group">
+           <label>Name</label>
+           <input type ="text"><br>
+           <label>Password</label>
+           <input type ="password"><br>
+           <label>Email</label>
+           <input type ="email">
+           <br> 
+                       </div>
+                       <div class ="form-group">
+           <label>Gender :</label> <br>
+           <label>Female</label> 
+           <input type ="radio" name ="Gender"> <br>
+            <label>Male</label> 
+           <input type ="radio" name ="Gender"> <br>
+           <label>Gender</label> 
+           <input type ="radio" name ="Gender"> <br>
+           <br>        </div>
+                       <div class ="form-group">
+           <label>Hobby :</label> <br>
+           <label>Football</label> 
+           <input type ="checkbox" name ="Hobby"> <br>
+           <label>Reading</label> 
+           <input type ="checkbox" name ="Hobby"> <br>
+           <label>Writing</label>
+           <input type ="checkbox" name ="Hobby"> <br>
+           <br>                
+                        </div>
+           <input type ="submit" value = Submit>
+           <input type ="reset"  value = reset >
+        </form>
+       </body>
+    </html> -->
+ 
+
+    
+    
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>بحث الذكاء الاصطناعي التوليدي كعامل مساعد للمطورين المبتدئين</title>
+    <style>
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background-color: #f4f7f9;
+            color: #222222;
+            line-height: 1.8;
+            margin: 20px auto;
+            padding: 10px;
+            max-width: 900px;
+        }
+        .page {
+            background-color: #ffffff;
+            border: 5px double #1b4f72;
+            border-radius: 8px;
+            padding: 35px;
+            margin-bottom: 30px;
+        }
+        h1 { color: #154360; font-size: 32px; margin-bottom: 10px; }
+        h2 { color: #154360; font-size: 24px; margin-top: 10px; margin-bottom: 15px; }
+        h3 { color: #2874a6; font-size: 20px; margin-top: 20px; }
+        h4 { color: #566573; margin-bottom: 5px; }
+        p { font-size: 17px; margin-bottom: 15px; text-align: justify; }
+        ul, ol { font-size: 17px; margin-bottom: 15px; padding-right: 25px; }
+        li { margin-bottom: 8px; }
+        table { width: 100%; margin-bottom: 20px; border-bottom: 2px solid #d6eaf8; padding-bottom: 15px; }
+        img { max-width: 100%; height: auto; border-radius: 8px; mix-blend-mode: multiply;}
+        pre { background-color: #f8f9f9; border: 1px solid #ccd1d1; border-left: 5px solid #2874a6; padding: 15px; font-size: 15px; border-radius: 5px; overflow-x: auto; }
+        a { color: #1a5276; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+        .actions { text-align: center; margin: 15px 0; }
+        button { background-color: #1f618d; color: white; border: none; padding: 8px 16px; font-size: 15px; font-family: Tahoma, Arial, sans-serif; border-radius: 5px; cursor: pointer; margin: 5px; }
+        button:hover { background-color: #154360; }
+        #welcomeMsg { color: #1f618d; font-weight: bold; font-size: 18px; margin-top: 8px; text-align: center; }
+        .light-blue-bg { background-color: #d6eaf8; }
+        .light-blue-bg .page { background-color: #f7fbff; }
+        .gray-text { color: #566573; }
+        .navy-text { color: #154360; }
+        .sub-text { color: #566573; }
+        .info-line { color: #566573; font-weight: bold; }
+        .info-line b { color: #154360; }
+    </style>
+</head>
+<body>
+
+    <div class="page">
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td align="center" valign="top" width="50%">
+                    <img src="ministry_logo.jpg" alt="ministry_logo" width="105">
+                    <br>
+                    <b class="navy-text">وزارة التعليم العالي والبحث العلمي</b><br>
+                    <small class="sub-text">Ministry of Higher Education and Scientific Research</small>
+                </td>
+                <td align="center" valign="top" width="50%">
+                    <img src="delta_logo.jpg" alt="delta_logo" width="80">
+                    <br>
+                    <b class="navy-text">معهد الدلتا العالي لنظم المعلومات الإدارية والمحاسبية </b><br>
+                    <small class="sub-text">Delta Higher Institute for Management Information Systems and Accounting</small>
+                </td>
+            </tr>
+        </table>
+
+        <div class="actions">
+            <button onclick="showWelcome()">رسالة ترحيب</button>
+            <button onclick="changeTheme()">تغيير لون الخلفية</button>
+            <p id="welcomeMsg"></p>
+        </div>
+
+        <center>
+            <h1>الذكاء الاصطناعي التوليدي</h1>
+            <h2>كعامل مساعد للمطورين المبتدئين</h2>
+        </center>
+
+        <br>
+
+        <center>
+            <img src="Cover.jpg" alt="Cover" width="550">
+        </center>
+
+        <p align="right" class="info-line"><b>اسم الطالبة :</b> منة عبد الحميد عبد الوهاب الشيخ</p>
+        <p align="right" class="info-line"><b>اسم الدكتورة :</b> مها فؤاد زغلول</p>
+        <p align="right" class="info-line"><b>الرقم الجامعي :</b> 2502576</p>
+        <p align="right" class="info-line"><b>المجموعة :</b> هـ</p>
+        <p align="right" class="info-line"><b>السكشن :</b> ١٥٢</p>
+    </div>
+
+    <div class="page">
+        <h2>دور تقنيات الذكاء الاصطناعي التوليدي في دعم مطوري الويب المبتدئيين</h2>
+
+        <h3>. مقدمه :</h3>
+        <p>عندما يبدأ أي طالب في دراسة مجال تطوير الويب تصادفه صدمة في البداية المتمثلة في جمود الأكواد وصعوبة فهم العلاقة بين السطور المكتوبة والنتيجة التي تظهر على الشاشة. تاريخياً كان الطالب يعتمد على الكتب والبحث الطويل في المنتديات البرمجية لحل مشكلة أو فهم كود معقد، أما اليوم فقد تبدل هذا الواقع مع دخول نماذج الذكاء الاصطناعي التوليدي مثل ChatGPT, Gemini كأدوات تفاعلية حية داخل البيئة التعليمية.</p>
+
+        <p>يهدف هذا البحث إلى إلقاء الضوء بشكل واقعي على كيفية استغلال هذه التقنيات كمساعد شخصي ذكي يرافق المطور المبتدئ ويشرح له منطق البرمجة خطوة بخطوة مع تحليل الأثر الإيجابي لتوفير هذا الدعم الفوري على سرعة استيعاب المفاهيم البرمجية.</p>
+
+        <p>ولم يعد الأمر يقتصر على مجرد تصحيح الأخطاء الإملائية في الأكواد، بل امتد ليشمل فهم هيكلة البرمجيات بشكل كامل ومبسط وهو ما كان يتطلب سابقاً سنوات من الخبرة العملية المتراكمة أو الاستعانة بمطورين محترفين لشرحها.</p>
+
+        <p>إن هذا الأسلوب التفاعلي يمنح المتعلم القدرة على طرح أسئلة فرعية متتالية دون خجل أو تردد، مما يخلق تجربة تعليمية متخصصة وموجهة بدقة نحو نقاط ضعف الطالب لمعالجتها، وبالتالي يتم سد الفجوة بين المناهج النظرية والتطبيقات العملية بشكل أسرع وأكثر كفاءة.</p>
+
+        <br>
+        <center><small> ١</small></center>
+    </div>
+<div class="page">
+        <h2>دور الذكاء الإصطناعي في شرح وتفكيك أكواد الويب</h2>
+
+        <h3>١- تصحيح الأخطاء (Debugging) وتتبع المنطق البرمجي:</h3>
+        <p>حيث تعتبر أخطاء الصيغة (Syntax Error) والأخطاء المنطقية (Logical Error) من أكبر العوائق التي تواجه المبتدئين في برمجيات الويب مثل (HTML, CSS, JavaScript). سابقاً، كان الخطأ البسيط في كتابة كود أو إغلاق قوس يتطلب ساعات من التفتيش اليدوي.</p>
+
+        <p><b class="gray-text">مع دخول الذكاء الإصطناعي التوليدي:</b></p>
+        <ul>
+            <li>يتم تحليل الكود المدخل فورياً وتحديد السطر البرمجي المسبب للمشكلة.</li>
+            <li>يقدم نموذج الذكاء الإصطناعي شرحاً لسبب حدوث الخطأ وليس مجرد التصحيح التلقائي, مما يعزز الفهم العميق لدى المطور المبتدئ.</li>
+            <li>يساعد في توضيح كيفية أداء الدوال Function والمتغيرات داخل البيئة التفاعلية للمتصفح.</li>
+        </ul>
+
+        <h3>٢- شرح الهيكلة والتنسيق (HTML, CSS):</h3>
+        <p>يساعد الذكاء الإصطناعي في إعادة صياغة الأكواد الثابتة إلى شروحات مبسطة:</p>
+
+        <ul>
+            <li><b class="gray-text">HTML:</b> يشرح أسباب اختيار وسوم معينة مثل (section أو article) بدلاً من الوسوم العامة مثل (div) لتعزيز مفهوم الويب الدلالي.</li>
+            <li><b class="gray-text">CSS:</b> يقدم نماذج بصرية وشروحات لخصائص التنسيق المعقدة مثل Flexbox, Grid موضحاً كيفية استجابة عناصر الصفحة للشاشات المختلفة.</li>
+        </ul>
+
+        <br>
+        <center><small> ٢</small></center>
+    </div>
+
+    <div class="page">
+        <h2>نموذج تطبيقي متقدم (فحص وإدخال بيانات النموذج Form Validation)</h2>
+
+        <p>يعد التفاعل مع نماذج إدخال البيانات Forms من أكثر المهارات الأساسية والواقعية التي يحتاجها المطور المبتدئ. عندما يحاول الطالب كتابة كود للتأكد من أن المستخدم أدخل البريد الإلكتروني وكلمة المرور بشكل صحيح قبل إرسال البيانات، غالباً ما يرتكب أخطاء بسيطة تؤدي لتعطل الصفحة. هنا يبرز دور الذكاء الإصطناعي في تفكيك هذه الشفرة وشرحها بسلاسة.</p>
+
+        <h3>* الكود البرمجي المراد فهمه:</h3>
+
+        <pre dir="ltr">
+function validateForm() {
+    let email = document.getElementById("userEmail").value;
+    let errorText = document.getElementById("errorMessage");
+
+    if (email == "") {
+        errorText.innerText = "يرجى إدخال البريد الإلكتروني!";
+        return false;
+    } else {
+        errorText.innerText = "تم الإدخال بنجاح";
+        return true;
+    }
+}
+        </pre>
+
+        <h3>* كيف يشرح AI هذا النموذج للمبتدئ؟</h3>
+        <ol>
+            <li><b class="gray-text">الوصول إلى عناصر الصفحة (document.getElementById):</b> يوضح AI للطالب أن المتصفح يرى صفحة الويب كشجرة من العناصر وهذه الأداة تعمل ككاشف يبحث عن العنصر المكتوب داخل الأقواس تحديداً ليقرأ قيمته.</li>
+            <li><b class="gray-text">التحقق الشرطي (if .... else):</b> يشرح المنطق البرمجي كأنها بوابة حراسة، إذا كانت خانة البريد فارغة (email == "") يتم إيقاف العملية وإظهار رسالة تنبيه للمستخدم، أما إذا كانت مليئة سيتم السماح بالمرور.</li>
+            <li><b class="gray-text">التفاعل المباشر (innerText):</b> يبين للمطور كيف يمكن للغة JavaScript تغيير النصوص الظاهرة للمستخدم على الشاشة فوراً وبدون الحاجة لإعادة تحميل الصفحة بالكامل.</li>
+        </ol>
+
+        <p>بهذا الأسلوب، يتحول الكود الجاف إلى خطوات منطقية متتابعة يفهم المبتدئ الغرض منها وكيفية استغلالها في مشاريع حقيقية.</p>
+
+        <br>
+        <center><small> ٣</small></center>
+    </div>
+
+    <div class="page">
+        <h2>التحذيرات والأثر المتبادل على مهارات المطور</h2>
+
+        <h3>١- التوازنات المطلوب مراعاتها عند الإستخدام:</h3>
+        <p>على الرغم من الإيجابيات الواسعة فإن الاعتماد على الذكاء الإصطناعي المفرط قد يؤدي إلى بعض الآثار السلبية إذا لم يدار بحذر:</p>
+
+        <ul>
+            <li><b class="gray-text">الإعتماد الكلي على الأكواد الجاهزة:</b> قد يفقد المطور المبتدئ القدرة على التفكير التفكيكي المباشر للمشكلات إذا اعتاد على نقل الحلول الجاهزة دون معالجة ذهنية.</li>
+            <li><b class="gray-text">الهلوسة البرمجية:</b> قد تولد النماذج أحياناً مكتبات غير موجودة أو حلولاً غير آمنة برمجياً، مما يتطلب دائماً مراجعة الكود واختباره.</li>
+        </ul>
+
+        <h3>٢- القواعد الذهبية للإستخدام الأمثل:</h3>
+        <ul>
+            <li>الاستعانة بالذكاء الإصطناعي كمساعد وشارح وليس كبديل للتفكير.</li>
+            <li>اختبار كل جزء من الكود يتم الحصول عليه داخل بيئة التطوير المحلية (IDE) وتتبع أثرها.</li>
+            <li>القراءة المستمرة للمستندات الرسمية للتأكد من صحة المعلومات.</li>
+        </ul>
+
+        <br>
+        <center><small> ٤</small></center>
+    </div>
+
+    <div class="page">
+        <h2>المراجع والمصادر :</h2>
+
+        <ul>
+            <li>
+                <b class="navy-text">شبكة موزيلا للمطورين (MDN Web Docs – النسخة العربية)</b>
+                <ul>
+                    <li>
+                        <h4>اسم المرجع :</h4>
+                        - توثيق أساسيات HTML وهيكلة المستندات الإلكترونية للمبتدئين.
+                        <br><br>
+                        <a href="https://mozilla.org" target="_blank">https://mozilla.org</a>
+                    </li>
+                </ul>
+            </li>
+            <br>
+            <li>
+                <b class="navy-text">أكاديمية حاسوب :</b>
+                <ul>
+                    <li>
+                        <h4>اسم المرجع :</h4>
+                        - دليل المبتدئين في التعامل مع نماذج الإدخال (HTML Forms) وبناء الواجهات الأمامية.
+                        <br><br>
+                        <a href="https://hsoub.com" target="_blank">https://hsoub.com</a>
+                    </li>
+                </ul>
+            </li>
+            <br>
+            <li>
+                <b class="navy-text">منصة عالم التقنية / المقالات التعليمية :</b>
+                <ul>
+                    <li>
+                        <h4>اسم المرجع :</h4>
+                        - دور نموذج الذكاء الاصطناعي التوليدي في دعم وتبسيط رحلة التعلم الذاتي للمبرمجين المبتدئين.
+                        <br><br>
+                        <a href="https://tech-wd.com" target="_blank">https://tech-wd.com</a>
+                    </li>
+                </ul>
+            </li>
+            <br>
+            <li>
+                <b class="navy-text">منصة رواق / المبادرة العربية للتعليم المفتوح :</b>
+                <ul>
+                    <li>
+                        <h4>اسم المرجع :</h4>
+                        - مادة "مقدمة في تطوير الويب وتقنيات الإنترنت" إستراتيجيات حل المشكلات البرمجية.
+                        <br><br>
+                        <a href="https://rwaq.org" target="_blank">https://rwaq.org</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+
+        <br>
+        <center><small> ٥</small></center>
+    </div>
+
+    <script>
+        function showWelcome() {
+            alert("السلام عليكم ورحمة الله وبركاته");
+            document.getElementById("welcomeMsg").innerText = "السلام عليكم ورحمة الله وبركاته";
+        }
+
+        function changeTheme() {
+            document.body.classList.toggle("light-blue-bg");
+        }
+    </script>
+
+</body>
+</html>
